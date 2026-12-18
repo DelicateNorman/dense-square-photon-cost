@@ -1,0 +1,12 @@
+$ python3 -B polynomial.py
+proved 0.12828168881294 < constant < 0.12828168881295
+proved 0.36736066239735 < position coefficient < 0.36736066239736
+coarse estimate, angle and width thresholds passed
+
+$ python3 -B direct.py
+n=2: d=[0.311962020011624 +/- 2.99e-16], broken |moment|*n=[0.0098366324150 +/- 3.58e-14]
+n=3: d=[0.250735242945398 +/- 2.38e-17], broken |moment|*n=[0.0098366324150 +/- 3.58e-14]
+n=8: d=[0.174201771612615 +/- 7.33e-17], broken |moment|*n=[0.0098366324150 +/- 3.58e-14]
+n=31: d=[0.140132032761247 +/- 2.01e-16], broken |moment|*n=[0.0098366324150 +/- 3.58e-14]
+n=211: d=[0.130022734606298 +/- 2.62e-16], broken |moment|*n=[0.0098366324150 +/- 3.58e-14]
+direct constant: [0.12828168881294533143 +/- 4.44e-21] coefficient of 1/n: [0.36736066239735793454 +/- 2.29e-21]
