@@ -1,0 +1,14 @@
+$ python3 -B algebra.py
+rank-two projector and determinant curvature: 9*z/100 - 9/(100*z)
+nine distinct characters; undersampling and second-order alias detected
+
+$ python3 -B probe.py
+n=1, curvature=1.0000000000, Dx=0.9341765544, Dy=0.1308996939
+n=2, curvature=1.0000000000, Dx=0.4670882772, Dy=0.1381718991
+n=3, curvature=1.0000000000, Dx=0.3113921848, Dy=0.1472621556
+n=4, curvature=1.0000000000, Dx=0.2335441386, Dy=0.1544616388
+n=7, curvature=1.0000000000, Dx=0.1334537935, Dy=0.1677152328
+n=10, curvature=1.0000000000, Dx=0.0934176554, Dy=0.1747132278
+18 orthonormal but incorrectly glued frames rejected
+n=2, Fourier Dy at 64,256,1024: 0.13907884 0.13839850 0.13822855
+n=5, Fourier Dy at 64,256,1024: 0.16089545 0.16021512 0.16004516

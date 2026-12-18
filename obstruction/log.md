@@ -1,0 +1,13 @@
+# Development record · 18 December 2026 UTC
+
+**11:02–11:05.** Rechecked [#2902](https://github.com/OpenRSI-Foundation/physics-commons/issues/2902) after the [carrier-family result](https://github.com/OpenRSI-Foundation/physics-commons/issues/2902#issuecomment-7838400537). Tried to allow unrelated envelopes by representing their samples as a path of orthonormal rows. The endpoint is a cyclic shift with a phase. Fractional powers of this shift minimize the frequency cost slice by slice but have a branch discontinuity. The position and momentum calculations gave the same two-sided folded weights in different row coordinates.
+
+**11:06–11:08.** The complement of the rows has fixed rank and its winding is forced by the seam. The key estimate is derivative control after dropping all but two adjacent orders per row. The same complementary projection is seen in both row systems. Concentration on a fixed Fourier square suggested a contradiction with the obstruction to local Chern bands. Found the shifted nine-point compression to deal with growing matrices. Derived the curvature identity directly at Sobolev regularity.
+
+Cross-checked OpenAlex and arXiv for flat bands, compactly supported Wannier functions, Gabor vector bundles and thresholds. Read [Chen et al.](https://arxiv.org/abs/1311.4956v2) and [Read](https://arxiv.org/abs/1608.04696v3) for the Laurent obstruction. Compared the window count in [Liu et al.](https://arxiv.org/abs/2612.22392v1) and [Caragea and Pfander](https://arxiv.org/abs/2609.06255v3). These are context, not evidence that our energy claim follows just from a window count.
+
+**11:08–11:10.** Wrote the argument for every fixed positive rank overhead. Used the determinant line to reduce the last step to elementary factorization. Used only the elementary pulse upper comparison, so that the answer is independent of the original asymptotic expansion and its constant.
+
+**11:10–11:13.** Built numerical probes and exact algebra controls. Fixed the endpoint parameter of the incorrect-winding examples after a negative control failed. Checked the phase sign independently with signed minors, the kinetic weights via the physical Fourier transform, and compactness via singular-value sums. See the [audit](checks.md) for evidence and limitations.
+
+[39 selected redacted timed tool excerpts](trace.jsonl) include preliminary draft fragments and test results as they developed. These are not a full transcript. Local paths and interpreter settings are removed or shortened. Creation entries give input excerpts and the empty object for a successful patch; earlier drafts need not remain as separate files. Tool: OpenAI Codex (gpt-6.3-astra xhigh).
