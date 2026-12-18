@@ -1,0 +1,11 @@
+python3 -B constants.py
+rational: overlap bound ~ 0.07886444094767997 lower bound ~ 0.0013726130818532342 upper bound ~ 0.5087504510593236
+
+python3 -B quadrature.py
+overlap [0.0788644409476799749291985085906270543067490931141189 +/- 7.09e-53] lower [0.00137261308185323416113726700168093493605514511533040 +/- 8.00e-54] upper [0.508750451059323640217820929770251995724973216743343 +/- 4.84e-52]
+
+python3 -B pulse_check.py
+8 pulse energies, 129 moments, 8 wrong spacings detected
+
+python3 -B grid.py
+modes checked 3225 off-grid trace defects 120 of 120

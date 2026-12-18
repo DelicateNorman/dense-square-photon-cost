@@ -1,0 +1,15 @@
+# Checks and limitations
+
+[Output](check_output.txt) · [Guide](README.md)
+
+**Numerics for the corner constant.** [constants.py](constants.py) uses rational arithmetic, the Machin identity for $\pi$ and argument reduction for $\log$. The two arctangents use alternating truncations. For $1\le x\le2$ and $z=(x-1)/(x+1)$ the tail after degree 63 of twice the odd-power series is at most $2z^{65}/(65(1-z^2))$. All comparisons are rational; the displayed decimal approximations are not outward endpoints. The [second computation](quadrature.py) integrates the single logarithm of p. 7 and both integrals of $1/x$ with balls at 176 bits. For p. 8 it integrates the taper, derivative and weighted position squares to evaluate the bound, rather than using the closed form directly. These give
+$$
+      .001372<C<.509 .
+$$
+They do not determine $C$ to high accuracy. Equation (1) is an asymptotic statement with a variationally specified coefficient.
+
+**Minimal dimensions.** [pulse_check.py](pulse_check.py) splits the line at both the original and translated breakpoints and integrates products with the modulation phase on each surviving interval. It uses interval quadrature at 160 bits. The energy integral uses the envelope derivative and the carrier derivative on the same intervals. Eight parameter pairs, including $n=1$ and $k=n$, give 129 moment tests and eight energy comparisons. The controls replace $r$ by $r+1$ in the carrier spacing but retain just $r$ components. In each case the magnitude of the first nontrivial real-displacement moment then exceeds $10^{-5}$. The proof covers every integer moment by the support and character calculation, not just these tests.
+
+**Exact frequency sampling.** [grid.py](grid.py) tests the mode identity behind p. 14 with a rational test taper, using $w/L=1/8$. It checks both lengths rounded by the ceiling formula for $1\le n\le60$. With $N=LD/\pi$ and $B$ the sum of the two squared frequency masks in cell units, every residue must satisfy $\sum_j B(k/N-j)=1$. The 3,225 residue checks are exact fractions. Replacing $N$ by $N+1/3$ gives a defect in $\sum_k B(k/N)=N$ in all 120 tests with that changed $N$. This is a trace check of the mask weights, not a theorem that the rounding rule is the only possible one. The polynomial test taper is not used for the Fourier tail bound.
+
+**Analytical review points.** We rechecked that the direction of every translated weight follows the cell output: on the left of the origin, a negative guess incurs $X_+$, while a positive guess incurs $(-X)_+$. In the lower estimate the two translation sums act on $K^*K$, not $KK^*$. In the upper estimate each shifted decision is counted exactly once. The discontinuous extension of the interval Fourier modes is only on the output side of the operator being compared; its input kernel is zero near the interval ends. These distinctions are needed in the energy proof. The finite calculations test normalizations and comparisons. They neither verify the infinite-dimensional proof mechanically nor answer the question about excess at $n+1$.
