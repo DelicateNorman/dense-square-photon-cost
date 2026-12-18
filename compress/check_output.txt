@@ -1,0 +1,10 @@
+$ python3 -B slab.py
+exact Cauchy entries: 940
+rank, sharp 3^(-r) error and bad-center rejection: 20 slabs
+integrated rational majorant checked through r=1000 (selected orders)
+
+$ python3 -B cyclic.py
+p,q=4,5 tail=18041/97682 broken zeros=[13, 13, 13, 13] restored=0/15 broken
+p,q=9,17 tail=1094417/35343025 broken zeros=[13, 13, 13, 13] restored=0/15 broken
+p,q=31,73 tail=1833901/747918925 broken zeros=[13, 13, 13, 13] restored=0/15 broken
+p,q=123,211 tail=5022555182417/28360063831936225 broken zeros=[13, 13, 13, 13] restored=0/15 broken
