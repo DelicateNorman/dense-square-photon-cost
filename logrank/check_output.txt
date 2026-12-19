@@ -1,0 +1,16 @@
+python3 -B cycle.py
+3 3 9 27 alias entries 27 wrong sign / no aliases: 16 24 missing corner: 27
+4 3 12 36 alias entries 48 wrong sign / no aliases: 20 44 missing corner: 27
+5 3 15 45 alias entries 75 wrong sign / no aliases: 48 70 missing corner: 27
+4 4 16 64 alias entries 64 wrong sign / no aliases: 28 60 missing corner: 28
+
+python3 -B weights.py
+mask tests and failures without residual: 64 60
+folded weight sums: 1989
+Gaussian identity: 24 trials, error < 1e-65; wrong phase, no aliases, normalization: [16, 21, 24]
+
+python3 -B ../compress/cyclic.py
+p,q=4,5 tail=18041/97682 broken zeros=[13, 13, 13, 13] restored=0/15 broken
+p,q=9,17 tail=1094417/35343025 broken zeros=[13, 13, 13, 13] restored=0/15 broken
+p,q=31,73 tail=1833901/747918925 broken zeros=[13, 13, 13, 13] restored=0/15 broken
+p,q=123,211 tail=5022555182417/28360063831936225 broken zeros=[13, 13, 13, 13] restored=0/15 broken

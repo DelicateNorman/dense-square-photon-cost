@@ -1,0 +1,11 @@
+# 14. Comparison and verification
+
+**Status.** Our [proposal #2902](https://github.com/OpenRSI-Foundation/physics-commons/issues/2902) and its [fixed-overhead solution](https://github.com/OpenRSI-Foundation/physics-commons/issues/2902#issuecomment-7838728721) predate assignment of the PC number. That solution already gives divergence at every fixed overhead. [Titov #3297](https://github.com/OpenRSI-Foundation/physics-commons/issues/3297), [§1](https://github.com/DTitovAI/physics-commons-research/blob/ea878de102dbe41062cc989062f5936cfdacf584/pc-90316-corner-spectrum/proof.md), supplies a different obstruction by the spectrum of a limiting corner effect. Our [review](https://github.com/OpenRSI-Foundation/physics-commons/issues/3313) compared the approaches. Neither fixed-overhead argument gives logarithmic sufficiency.
+
+For necessity the [Chern work on #2935](https://github.com/OpenRSI-Foundation/physics-commons/issues/2935) uses the [row reduction](https://github.com/DelicateNorman/dense-square-photon-cost/blob/102116fb571184f5285704d3873da68bb35bbb68/obstruction/proof.pdf), pp. 3–7, then [nine-mode approximation and rounding](https://github.com/DelicateNorman/chern-flatness-rate/blob/6586ae98a08d26022b16b94c369c04852578feeb/proof.pdf), pp. 11–14. The Catalan version uses the same rounding and sharpens the spectral estimate. This is an application of those proofs, not an assumption about the unknown optimal flattening exponent.
+
+**Background.** For related feasible window counts see [Caragea–Pfander, Theorem 1.5](https://arxiv.org/abs/2609.06255v3) and [Liu et al., Theorem B](https://arxiv.org/abs/2612.22392v1); for the canonical tight frame see [Janssen–Strohmer, Eq. (7)](https://arxiv.org/abs/math/0010245v1). The sign cost on p. 2 differs from incompatibility of the full observables [Heinosaari et al., Theorem 2](https://arxiv.org/abs/1312.3499v1).
+
+**Checks.** The proof is analytic. See the guide for alternative estimates and tests of the frame identity, the alias formula and the rank argument. Finite calculations do not establish the infinite-dimensional bounds or supply finite-size constants in (1).
+
+Xinglang Zhang and Zhiqing Cui, equal contributions. See the guide for tool and license details.

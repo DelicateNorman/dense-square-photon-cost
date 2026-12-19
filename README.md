@@ -2,6 +2,8 @@
 
 Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions (50% each): supervision and computing resources.
 
+**PC-90316 update.** [Logarithmic overhead](logrank/README.md) · [14-page paper](logrank/proof.pdf) · [Checks](logrank/checks.md). A sufficiently large constant times log n extra dimensions suffices for the first photon correction, matching the necessary order. The sharp coefficient is unknown. The [fixed-overhead proof](obstruction/README.md) gives divergence of the scaled gap at n+1. Also see the [earlier compression](compress/README.md) and [common-envelope result](carriers/README.md). Below is the historical proposal; its open question has a proposed negative solution.
+
 [15-page proof](proof.pdf) · [Verification notes](checks.md) · [Output](check_output.txt) · [Log](log.md) · [Selected timed tool excerpts](trace.jsonl)
 
 For perfect single-use discrimination of all oscillator displacements on $\sqrt{\pi/n}(\mathbb Z+i\mathbb Z)$, let $m_r(n)$ be the infimum of the input signal photon count for a noiseless retained reference of dimension at most $r$.
